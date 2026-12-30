@@ -79,6 +79,10 @@ Projeção sobre a base dia a dia de 2026, deslocando apenas a temperatura: cont
 
 Carga anual total projetada: continuidade 29,25 milhões, aquecimento +2°C 29,72 milhões, resfriamento −2°C 28,80 milhões (soma das cargas médias diárias dos quatro subsistemas ao longo do ano).
 
+![Cenários de carga 2027 sobre a base de 2026](imagens/projecao_carga_2027.png)
+
+![Perfil de temperatura por região, faixa histórica e cenários de ±2°C](imagens/projecao_temperatura_2027.png)
+
 Leituras:
 
 - No total do SIN, +2°C eleva a carga em cerca de 1,7% e −2°C reduz em cerca de 1,6%.
@@ -98,6 +102,7 @@ Leituras:
 ├── main.ipynb          # notebook completo: coleta, exploração, modelos e cenários
 ├── Dados_carga/        # CSVs de carga diária do ONS, um por ano (2022 a 2026)
 ├── Dados_temperatura/  # CSVs de temperatura das capitais e médias por subsistema
+├── imagens/            # gráficos de cenários usados neste README
 └── README.md
 ```
 
