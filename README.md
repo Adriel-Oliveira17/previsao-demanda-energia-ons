@@ -79,9 +79,9 @@ Projeção sobre a base dia a dia de 2026, deslocando apenas a temperatura: cont
 
 Carga anual total projetada: continuidade 29,25 milhões, aquecimento +2°C 29,72 milhões, resfriamento −2°C 28,80 milhões (soma das cargas médias diárias dos quatro subsistemas ao longo do ano).
 
-![Cenários de carga 2027 sobre a base de 2026](imagens/projecao_carga_2027.png)
+![Cenários de carga 2027 sobre a base de 2026](Imagens/projecao_carga_2027.png)
 
-![Perfil de temperatura por região, faixa histórica e cenários de ±2°C](imagens/projecao_temperatura_2027.png)
+![Perfil de temperatura por região, faixa histórica e cenários de ±2°C](Imagens/projecao_temperatura_2027.png)
 
 Leituras:
 
